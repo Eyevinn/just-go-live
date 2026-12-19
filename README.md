@@ -4,11 +4,11 @@ A simple web application for quick live broadcasting using Eyevinn Live Encoding
 
 ## 🚀 Available as a Service
 
-**Just Go Live** is now available as a ready-to-use service in [Open Source Cloud](https://app.osaas.io/browse/eyevinn-just-go-live)! 
+**Just Go Live** is now available as a ready-to-use service in [Open Source Cloud](https://www.liivo.ai/service/eyevinn-just-go-live.html)! 
 
 Deploy instantly without any setup - just click and start streaming. Perfect for quick live broadcasts, demos, or testing.
 
-[**Launch Just Go Live on OSaaS →**](https://app.osaas.io/browse/eyevinn-just-go-live)
+[**Launch Just Go Live on OSaaS →**](https://www.liivo.ai/service/eyevinn-just-go-live.html)
 
 ## Screenshots
 
